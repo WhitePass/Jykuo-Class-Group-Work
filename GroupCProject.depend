@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1773744287 source:c:\users\hsuyi\onedrive\desktop\groupcproject\main.cpp
+	<graphics.h>
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1266069014 c:\program files (x86)\codeblocks-ep\sdk\winbgim\include\graphics.h
+	<windows.h>
+	<limits.h>
+	<sstream>
+
+1773906309 source:c:\users\11115\desktop\groupcproject\main.cpp
+	<graphics.h>
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
